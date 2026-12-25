@@ -1,0 +1,236 @@
+[
+ {
+  "id": 1,
+  "tender": "Viên An",
+  "context": "Xây trường mầm non, kết cấu dạng nhà, cấp III",
+  "rule": "Công trình tương tự: công trình giáo dục, đào tạo, cấp III",
+  "grounds": "a",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/goi-thau-so-01-thi-cong-xay-lap-cong-trinh-truong-mam-non-vien-an-post200778.html"
+ },
+ {
+  "id": 3,
+  "tender": "Quế Sơn",
+  "context": "Xây nhà thi đấu thể thao, có phần điện",
+  "rule": "Cán bộ phụ trách điện: đã thi công hoàn thành hệ thống điện trong công trình dân dụng, có đường dây trung áp và trạm biến áp",
+  "grounds": "abc",
+  "result": "giữ nguyên",
+  "url": "https://baodauthau.vn/trao-doi-nghiep-vu-ngay-08112024-tieu-chi-hop-dong-tuong-tu-loi-so-lieu-thieu-ho-so-post168764.html"
+ },
+ {
+  "id": 4,
+  "tender": "Đường ĐX 144",
+  "context": "Xây đường cấp III, 166 tỷ đồng",
+  "rule": "Thiết bị: lu bánh thép tải trọng từ 25 tấn",
+  "grounds": "d",
+  "result": "giữ nguyên",
+  "url": "https://baodauthau.vn/nha-thau-keu-tieu-chi-kho-dap-ung-post189832.html"
+ },
+ {
+  "id": 5,
+  "tender": "Mầm non Vĩnh Thạnh",
+  "context": "Xây trường mầm non",
+  "rule": "Cán bộ quản lý, vận hành máy thi công: tốt nghiệp đại học trở lên chuyên ngành máy xây dựng, 2 công trình cấp III trở lên",
+  "grounds": "c",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/lap-lai-tieu-chi-lam-kho-nha-thau-post189906.html"
+ },
+ {
+  "id": 6,
+  "tender": "Bệnh viện ĐH Trà Vinh",
+  "context": "Xây và lắp thiết bị bệnh viện, 88 tỷ đồng",
+  "rule": "Chỉ huy trưởng lắp thiết bị: đã lắp thiết bị công trình dân dụng trong đó có cả thang máy và điều hòa; không được cộng nhiều hợp đồng",
+  "grounds": "bc",
+  "result": "sửa một phần",
+  "url": "https://baodauthau.vn/goi-thau-so-12-thi-cong-xay-dung-va-cung-cap-lap-dat-thiet-bi-xay-dung-khong-bao-gom-thiet-bi-tram-bien-ap-va-may-phat-dien-post216133.html"
+ },
+ {
+  "id": 8,
+  "tender": "Quảng trường Cần Giờ",
+  "context": "Xây quảng trường, 197 tỷ đồng",
+  "rule": "Cán bộ an toàn lao động: chỉ nhận chuyên ngành bảo hộ lao động",
+  "grounds": "c",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/sua-doi-tieu-chi-nhan-su-tao-thuan-loi-cho-nha-thau-post177554.html"
+ },
+ {
+  "id": 9,
+  "tender": "Bệnh viện ĐH Trà Vinh",
+  "context": "Xây bệnh viện, 88 tỷ đồng; bản vẽ ghi lực ép cọc 83-110 tấn",
+  "rule": "Thiết bị: máy ép cọc, lực ép từ 860 tấn",
+  "grounds": "de",
+  "result": "giữ nguyên",
+  "url": "https://baodauthau.vn/goi-thau-so-12-thi-cong-xay-dung-va-cung-cap-lap-dat-thiet-bi-xay-dung-khong-bao-gom-thiet-bi-tram-bien-ap-va-may-phat-dien-post216133.html"
+ },
+ {
+  "id": 10,
+  "tender": "Quế Sơn",
+  "context": "Xây nhà thi đấu thể thao có khung nhịp lớn, cấp III, kèm thiết bị",
+  "rule": "Công trình tương tự: nhiều tầng, khung nhịp lớn, và có cung cấp, lắp đặt các thiết bị được liệt kê, cấp III, 22,4 tỷ đồng",
+  "grounds": "b",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/trao-doi-nghiep-vu-ngay-08112024-tieu-chi-hop-dong-tuong-tu-loi-so-lieu-thieu-ho-so-post168764.html"
+ },
+ {
+  "id": 12,
+  "tender": "Vĩnh Định",
+  "context": "Xây khu tưởng niệm, kết cấu dạng nhà, cấp III",
+  "rule": "Công trình tương tự: loại kết cấu nhà, kết cấu dạng nhà thuộc công trình văn hóa hoặc công trình tín ngưỡng, cấp III",
+  "grounds": "a",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/soat-loi-ve-tieu-chi-hop-dong-tuong-tu-chuan-muc-kip-thoi-se-han-che-kien-nghi-post209487.html"
+ },
+ {
+  "id": 14,
+  "tender": "Chi cục Thú y vùng III",
+  "context": "Mua thiết bị phòng thí nghiệm",
+  "rule": "Phải có giấy phép hoặc giấy ủy quyền bán hàng của nhà sản xuất, đại lý phân phối",
+  "grounds": "f",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/goi-thau-goi-so-1-mua-sam-trang-thiet-bi-phong-thi-nghiem-nam-2024-post157090.html"
+ },
+ {
+  "id": 16,
+  "tender": "Đường ĐX 144",
+  "context": "Xây đường, thoát nước, chiếu sáng, điện; 166 tỷ đồng, cấp III",
+  "rule": "Chỉ huy trưởng và cán bộ kỹ thuật phải có hợp đồng trùng khớp với từng hạng mục được liệt kê",
+  "grounds": "bc",
+  "result": "giữ nguyên",
+  "url": "https://baodauthau.vn/nha-thau-keu-tieu-chi-kho-dap-ung-post189832.html"
+ },
+ {
+  "id": 17,
+  "tender": "Mầm non Phú Mỹ",
+  "context": "Xây trường mầm non, 10 tỷ đồng",
+  "rule": "Cán bộ an toàn: tốt nghiệp đại học chuyên ngành bảo hộ lao động",
+  "grounds": "c",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/sua-doi-tieu-chi-nhan-su-tao-thuan-loi-cho-nha-thau-post177554.html"
+ },
+ {
+  "id": 20,
+  "tender": "ĐT 940",
+  "context": "Sửa mặt đường, 8,5 tỷ đồng; ưu đãi dành riêng cho doanh nghiệp nhỏ chỉ áp dụng gói xây lắp tới 5 tỷ đồng",
+  "rule": "Nhà thầu phải là doanh nghiệp nhỏ hoặc siêu nhỏ",
+  "grounds": "e",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/goi-thau-thi-cong-xay-dung-post199882.html"
+ },
+ {
+  "id": 21,
+  "tender": "Đường ĐX 144",
+  "context": "Xây đường, thoát nước, chiếu sáng, điện; 166 tỷ đồng, cấp III",
+  "rule": "Công trình tương tự phải thi công hoàn thiện từ nền đường đến áo đường, có tường chắn, điện và đúng loại trụ được liệt kê",
+  "grounds": "b",
+  "result": "giữ nguyên",
+  "url": "https://baodauthau.vn/nha-thau-keu-tieu-chi-kho-dap-ung-post189832.html"
+ },
+ {
+  "id": 23,
+  "tender": "Bệnh viện ĐH Trà Vinh",
+  "context": "Xây và lắp thiết bị bệnh viện, 88 tỷ đồng; việc thử tĩnh cọc thuộc một gói thầu khác, không có trong bảng khối lượng",
+  "rule": "Phải có thuyết minh biện pháp thử tĩnh cọc đầy đủ, khả thi; thiếu thì không đạt",
+  "grounds": "e",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/goi-thau-so-12-thi-cong-xay-dung-va-cung-cap-lap-dat-thiet-bi-xay-dung-khong-bao-gom-thiet-bi-tram-bien-ap-va-may-phat-dien-post216133.html"
+ },
+ {
+  "id": 26,
+  "tender": "Chi cục Thú y vùng III",
+  "context": "Mua thiết bị phòng thí nghiệm",
+  "rule": "Tủ ấm thể tích 165L, Model MCO-170ACL-PE, hãng PHCbi, Nhật Bản",
+  "grounds": "f",
+  "result": "sửa một phần",
+  "url": "https://baodauthau.vn/goi-thau-goi-so-1-mua-sam-trang-thiet-bi-phong-thi-nghiem-nam-2024-post157090.html"
+ },
+ {
+  "id": 27,
+  "tender": "Huế, Huỳnh Thúc Kháng",
+  "context": "Chỉnh trang đường đô thị: mặt đường, vỉa hè, thoát nước; 38 tỷ đồng",
+  "rule": "Công trình tương tự: công trình chỉnh trang, cải tạo hoặc nâng cấp hạ tầng giao thông đô thị, có kết cấu vỉa hè, mặt đường, thoát nước mưa bằng cống, cấp IV",
+  "grounds": "ab",
+  "result": "giữ nguyên",
+  "url": "https://baodauthau.vn/goi-thau-so-07-toan-bo-phan-xay-lap-va-dam-bao-an-toan-giao-thong-cua-du-an-post216374.html"
+ },
+ {
+  "id": 28,
+  "tender": "Dầu Giây",
+  "context": "Xây đường vành đai, gói 46,7 tỷ đồng; theo thiết kế, phần đường dây trung thế, trạm biến áp, chiếu sáng tương đương cấp IV",
+  "rule": "Công trình tương tự: đường dây trung thế, trạm biến áp và điện chiếu sáng, cấp III, giá trị 2.612.782.000 đồng",
+  "grounds": "e",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/soat-loi-ve-tieu-chi-hop-dong-tuong-tu-chuan-muc-kip-thoi-se-han-che-kien-nghi-post209487.html"
+ },
+ {
+  "id": 30,
+  "tender": "Mầm non Vĩnh Thạnh",
+  "context": "Xây trường mầm non",
+  "rule": "Cán bộ phòng cháy chữa cháy công trường: tốt nghiệp đại học trở lên chuyên ngành PCCC",
+  "grounds": "c",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/lap-lai-tieu-chi-lam-kho-nha-thau-post189906.html"
+ },
+ {
+  "id": 33,
+  "tender": "Chiếu sáng cao tốc TP.HCM - Trung Lương",
+  "context": "Sửa hệ thống điện chiếu sáng, 8 tỷ đồng",
+  "rule": "Chỉ huy trưởng: đã phụ trách tối thiểu 1 công trình trên đường cao tốc",
+  "grounds": "ac",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/sua-doi-tieu-chi-nhan-su-tao-thuan-loi-cho-nha-thau-post177554.html"
+ },
+ {
+  "id": 34,
+  "tender": "Viên An",
+  "context": "Xây trường mầm non cấp III, 9,4 tỷ đồng",
+  "rule": "Chỉ huy trưởng: tối thiểu 5 năm hoặc 2 hợp đồng, từng là chỉ huy trưởng tối thiểu 2 công trình giáo dục cấp III trở lên",
+  "grounds": "ac",
+  "result": "sửa một phần",
+  "url": "https://baodauthau.vn/goi-thau-so-01-thi-cong-xay-lap-cong-trinh-truong-mam-non-vien-an-post200778.html"
+ },
+ {
+  "id": 35,
+  "tender": "Viên An",
+  "context": "Xây trường mầm non, giá gói 9.436.040.011 đồng, thời gian dưới 12 tháng; theo mẫu, yêu cầu nguồn lực tài chính bằng 30% giá gói",
+  "rule": "Yêu cầu nguồn lực tài chính: 2.996.000.000 VND",
+  "grounds": "e",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/goi-thau-so-01-thi-cong-xay-lap-cong-trinh-truong-mam-non-vien-an-post200778.html"
+ },
+ {
+  "id": 36,
+  "tender": "Huế, Huỳnh Thúc Kháng",
+  "context": "Gói xây lắp đường đô thị",
+  "rule": "Hợp đồng nguyên tắc cung cấp vật tư phải ghi rõ tên công trình và có dấu giáp lai của đơn vị cung cấp; thiếu thì không đạt",
+  "grounds": "g",
+  "result": "giữ nguyên",
+  "url": "https://baodauthau.vn/goi-thau-so-07-toan-bo-phan-xay-lap-va-dam-bao-an-toan-giao-thong-cua-du-an-post216374.html"
+ },
+ {
+  "id": 37,
+  "tender": "ĐT 940",
+  "context": "Sửa mặt đường, 8,5 tỷ đồng",
+  "rule": "Mỗi nhân sự chủ chốt: tối thiểu 02 hợp đồng tương tự",
+  "grounds": "c",
+  "result": "giữ nguyên",
+  "url": "https://baodauthau.vn/goi-thau-thi-cong-xay-dung-post199882.html"
+ },
+ {
+  "id": 38,
+  "tender": "Bệnh viện ĐH Trà Vinh",
+  "context": "Xây bệnh viện, 88 tỷ đồng, có các hạng mục phụ ngoài nhà",
+  "rule": "Yêu cầu kinh nghiệm riêng cho từng nhóm: sân đường và san nền, điện ngoài nhà, cấp thoát nước ngoài nhà; mỗi nhóm 02 công trình cấp IV trở lên",
+  "grounds": "b",
+  "result": "giữ nguyên",
+  "url": "https://baodauthau.vn/goi-thau-so-12-thi-cong-xay-dung-va-cung-cap-lap-dat-thiet-bi-xay-dung-khong-bao-gom-thiet-bi-tram-bien-ap-va-may-phat-dien-post216133.html"
+ },
+ {
+  "id": 39,
+  "tender": "Quảng trường Cần Giờ",
+  "context": "Xây quảng trường, 197 tỷ đồng",
+  "rule": "Cán bộ trắc địa: tốt nghiệp đại học trở lên thuộc chuyên ngành trắc địa",
+  "grounds": "c",
+  "result": "sửa",
+  "url": "https://baodauthau.vn/sua-doi-tieu-chi-nhan-su-tao-thuan-loi-cho-nha-thau-post177554.html"
+ }
+]

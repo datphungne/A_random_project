@@ -1,0 +1,6 @@
+tests
+.omc
+.next
+node_modules
+README.md
+*.tsbuildinfo

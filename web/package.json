@@ -1,0 +1,32 @@
+{
+  "name": "we-can-bid-web",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build:rules": "node scripts/build-rules.mjs",
+    "dev": "next dev -p 3210",
+    "build": "next build",
+    "start": "next start -p 3210",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@tesseract.js-data/vie": "^1.0.0",
+    "docx": "^9.19.0",
+    "jszip": "^3.10.2",
+    "next": "^16.5.3",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "5.9",
+    "vitest": "^3.2.7"
+  }
+}
